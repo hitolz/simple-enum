@@ -1,0 +1,22 @@
+[package]
+name = "simple-enum"
+version = "0.1.0"
+edition = "2021"
+authors = ["hitol <1126031033@qq.com>"]
+description = "easier to use rust enum"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/hitolz/simple-enum/"
+
+[dependencies]
+quote = "1.0"
+syn = { version = "2.0", features = ["full"] }
+proc-macro2 = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[lib]
+proc-macro = true
+
+[[bin]]
+name = "test"
+path = "src/simple-test.rs"
